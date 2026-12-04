@@ -395,8 +395,8 @@ export const contactInfo = {
     "Kolkata",
     "Pune",
   ],
-  mobile: "+91 8271810707",
-  mobileDisplay: "8271810707",
+  mobile: "+91 8976310707",
+  mobileDisplay: "8976310707",
   enquiry: "Info@genalfatech.com",
 };
 
