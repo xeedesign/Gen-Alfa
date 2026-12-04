@@ -45,6 +45,12 @@ export function ContactPage() {
                   {contactInfo.enquiry}
                 </a>
               </div>
+
+<div>
+  <span>GST No.</span>
+  <p>27DVMPA8338D1ZI</p>
+</div>
+
               <div className="contact-details-full">
                 <span>Branch Network (Major Metro Cities)</span>
                 <div className="contact-branches-grid">
