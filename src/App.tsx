@@ -1,4 +1,5 @@
-import { HashRouter, Route, Routes } from "react-router-dom";
+
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { SiteLayout } from "./components/Layout";
 import { AboutPage } from "./pages/AboutPage";
 import { CareersPage } from "./pages/CareersPage";
@@ -10,7 +11,7 @@ import { ServicesPage } from "./pages/ServicesPage";
 
 export function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
       <Routes>
         <Route element={<SiteLayout />}>
           <Route index element={<HomePage />} />
@@ -22,7 +23,7 @@ export function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
-    </HashRouter>
+    </BrowserRouter>
   );
 }
 
